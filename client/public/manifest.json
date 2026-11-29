@@ -1,0 +1,15 @@
+{
+  "short_name": "Phreddit",
+  "name": "Phreddit — Find your community",
+  "icons": [
+    {
+      "src": "brand-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#f7f7f8",
+  "background_color": "#f7f7f8"
+}

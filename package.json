@@ -1,0 +1,15 @@
+{
+  "name": "phreddit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A community discussion platform built with React, Express, and MongoDB",
+  "scripts": {
+    "start:server": "npm --prefix server start",
+    "start:client": "npm --prefix client start",
+    "build": "npm --prefix client run build",
+    "test": "npm run test:server && npm run test:client",
+    "test:server": "npm --prefix server test",
+    "test:db": "npm --prefix server run test:db",
+    "test:client": "npm --prefix client test -- --watchAll=false"
+  }
+}
